@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Zuri Hart — Official Links</title>
+  <meta name="description" content="Zuri Hart — exclusive photos, private messages & daily updates." />
+  <meta name="theme-color" content="#0b0908" />
+  <meta property="og:title" content="Zuri Hart" />
+  <meta property="og:description" content="See more of me — exclusive photos & private messages." />
+  <meta property="og:image" content="./zuri-hero.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <main class="shell">
+    <section class="hero-card" aria-label="Zuri Hart">
+      <img
+        class="hero-photo"
+        src="./zuri-hero.jpg"
+        alt="Zuri Hart"
+        width="1080"
+        height="1440"
+        decoding="async"
+        fetchpriority="high"
+      />
+      <div class="scrim" aria-hidden="true"></div>
+
+      <header class="top-bar">
+        <span class="status-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Online now
+        </span>
+      </header>
+
+      <div class="bottom-content">
+        <div class="identity">
+          <h1 class="name">
+            Zuri Hart
+            <span class="verified" title="Official page" aria-label="Verified">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" fill="#fff" />
+                <path d="M8 12.4l2.6 2.6 5.4-5.8" stroke="#0b0908" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+          </h1>
+          <p class="handle">@zurihart · Replies personally</p>
+        </div>
+
+        <button id="cta-btn" class="cta-btn" type="button">
+          <span class="cta-label">See more of me</span>
+          <svg class="cta-arrow" viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+            <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <p class="sub-note">Free preview inside · 18+ only</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 18+ Age Confirmation Modal -->
+  <div id="age-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="age-title" hidden>
+    <div class="modal-card">
+      <div class="modal-badge">18+</div>
+      <h2 id="age-title" class="modal-title">Confirm your age</h2>
+      <p class="modal-copy">
+        This destination contains exclusive adult-oriented creator content. Please confirm you are at least 18 years old to continue.
+      </p>
+
+      <label class="remember-row">
+        <input id="remember-consent" type="checkbox" checked />
+        <span>Remember my confirmation for 24 hours</span>
+      </label>
+
+      <div class="modal-actions">
+        <button id="confirm-age-btn" class="btn-primary" type="button">Yes, I am 18+ — Continue</button>
+        <button id="cancel-age-btn" class="btn-ghost" type="button">Go back</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
